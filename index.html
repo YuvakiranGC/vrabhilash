@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keus - Smart is the new home</title>
+    <!-- Importing Playfair Display for headings and Inter for body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+    <!-- Parallax Image Sequence Section -->
+    <section class="sequence-section" id="sequence">
+        <canvas id="sequence-canvas"></canvas>
+        
+        <!-- Center Text Block -->
+        <div class="seq-center-text">
+            <h3 class="seq-kicker">A HOME THAT PERCEIVES</h3>
+            <h2 class="seq-title">Ambience control</h2>
+            <p class="seq-desc">when light, climate, media and blinds, converge at a single click to create that perfect ambience every time.</p>
+        </div>
+
+        <!-- Bottom Options -->
+        <div class="seq-options">
+            <div class="seq-option" id="opt-1">
+                <h4>Curtain control</h4>
+                <p>integrate blinds into your scenes and experience the magic of ambience unfold</p>
+            </div>
+            <div class="seq-option" id="opt-2">
+                <h4>Lighting control</h4>
+                <p>when smart tech makes your light design, transform your space with a single tap</p>
+            </div>
+            <div class="seq-option" id="opt-3">
+                <h4>Climate control</h4>
+                <p>assign the right temperature for every mood to elevate your living experience</p>
+            </div>
+            <div class="seq-option" id="opt-4">
+                <h4>Media control</h4>
+                <p>enhance the potential of your scene by integrating music and media into the ambience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Remote Interaction Section -->
+    <section class="remote-section" id="remote">
+        <canvas id="remote-canvas"></canvas>
+        
+        <!-- Single Button Control -->
+        <div class="single-control">
+            <button class="remote-btn" id="btn-curtain">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="4" width="6" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Curtain</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

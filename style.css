@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    font-family: 'Inter', sans-serif;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Lenis Smooth Scroll */
+html.lenis { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-scrolling iframe { pointer-events: none; }
+
+
+/* Sequence Section */
+.sequence-section {
+    height: 100vh;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+canvas {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+/* Center Text in Sequence */
+.seq-center-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ffffff;
+    z-index: 10;
+    width: 100%;
+    padding: 0 2rem;
+    pointer-events: none;
+}
+
+.seq-kicker {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.seq-title {
+    font-family: 'Lora', serif;
+    font-size: 6rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.seq-desc {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 300;
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Bottom Options */
+.seq-options {
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.seq-option {
+    flex: 1;
+    color: #1a1a1a;
+}
+
+.seq-option h4 {
+    font-family: 'Lora', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.seq-option p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Remote Section */
+.remote-section {
+    position: relative;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#remote-canvas {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+.single-control {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(145deg, #383a3d, #1a1b1d);
+    border-radius: 20px;
+    padding: 10px;
+    border: 1px solid #444;
+    z-index: 20;
+    box-shadow: 
+        10px 10px 30px rgba(0,0,0,0.8),
+        inset 0px 2px 4px rgba(255,255,255,0.1);
+}
+
+.remote-btn {
+    background: none;
+    border: none;
+    outline: none;
+    color: #888;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 80px;
+    height: 80px;
+    font-family: 'Inter', sans-serif;
+    border-radius: 50%;
+}
+
+.remote-btn:focus {
+    outline: none;
+}
+
+.remote-btn:hover, .remote-btn.active {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+.remote-btn.active-highlight {
+    color: #fff;
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 0 15px rgba(255,255,255,0.2), inset 0 0 10px rgba(255,255,255,0.1);
+}
+
+.remote-btn svg {
+    width: 32px;
+    height: 32px;
+    stroke: currentColor;
+    fill: none;
+}
+
+.remote-btn span {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
